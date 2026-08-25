@@ -1,3 +1,93 @@
+LOOKING
+
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOOKING | Giyim & Moda</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+        body { background-color: #f8f9fa; color: #111; }
+        nav { background: #000; color: #fff; padding: 20px 50px; display: flex; justify-content: space-between; align-items: center; }
+        nav .logo { font-size: 26px; font-weight: 900; letter-spacing: 3px; }
+        nav ul { list-style: none; display: flex; gap: 20px; }
+        nav ul li a { color: #fff; text-decoration: none; font-size: 13px; text-transform: uppercase; letter-spacing: 1px; }
+        .hero { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200') center/cover; height: 60vh; color: white; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px; }
+        .hero h1 { font-size: 52px; letter-spacing: 4px; margin-bottom: 10px; }
+        .hero p { font-size: 18px; margin-bottom: 20px; opacity: 0.9; }
+        .hero .btn { background: #fff; color: #000; padding: 12px 30px; text-decoration: none; font-weight: bold; border-radius: 2px; }
+        .container { max-width: 1200px; margin: 50px auto; padding: 0 20px; }
+        .section-title { text-align: center; margin-bottom: 40px; font-size: 24px; letter-spacing: 2px; text-transform: uppercase; }
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 30px; }
+        .product-card { background: #fff; border-radius: 4px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        .product-card img { width: 100%; height: 320px; object-fit: cover; }
+        .product-info { padding: 20px; text-align: center; }
+        .product-title { font-size: 16px; margin-bottom: 8px; font-weight: 600; }
+        .product-price { font-size: 15px; color: #555; font-weight: bold; margin-bottom: 15px; }
+        .add-to-cart { background: #000; color: #fff; border: none; padding: 10px 20px; width: 100%; cursor: pointer; font-weight: bold; }
+        footer { background: #000; color: #666; text-align: center; padding: 30px; margin-top: 50px; font-size: 13px; }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">LOOKING</div>
+        <ul>
+            <li><a href="#">Anasayfa</a></li>
+            <li><a href="#">Yeni Sezon</a></li>
+            <li><a href="#">Erkek</a></li>
+            <li><a href="#">Kadın</a></li>
+        </ul>
+    </nav>
+    <section class="hero">
+        <h1>LOOKING</h1>
+        <p>Tarzını Yansıt, Farkını Ortaya Koy.</p>
+        <a href="#urunler" class="btn">Koleksiyonu Keşfet</a>
+    </section>
+    <div class="container" id="urunler">
+        <h2 class="section-title">Öne Çıkanlar</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=500" alt="T-Shirt">
+                <div class="product-info">
+                    <div class="product-title">Looking Basic Oversize T-Shirt</div>
+                    <div class="product-price">349,99 TL</div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500" alt="Ceket">
+                <div class="product-info">
+                    <div class="product-title">Looking Deri Ceket</div>
+                    <div class="product-price">1.299,99 TL</div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1542272604-780c36856842?w=500" alt="Pantolon">
+                <div class="product-info">
+                    <div class="product-title">Looking Slim Fit Pantolon</div>
+                    <div class="product-price">599,99 TL</div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?w=500" alt="Sweatshirt">
+                <div class="product-info">
+                    <div class="product-title">Looking Kapüşonlu Sweatshirt</div>
+                    <div class="product-price">499,99 TL</div>
+                    <button class="add-to-cart">Sepete Ekle</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2026 LOOKING. Tüm Hakları Saklıdır.</p>
+    </footer>
+</body>
+</html>
+
 <!DOCTYPE html>
 <html lang="tr">
 <head>
